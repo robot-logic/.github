@@ -1,0 +1,24 @@
+name: Fallo
+description: Algo que no funciona como debería.
+type: Bug
+body:
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: Qué pasa
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Cómo reproducirlo
+      placeholder: "1. Abrir…\n2. Pulsar…"
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué debería pasar
+  - type: input
+    id: donde
+    attributes:
+      label: Dónde
+      description: URL, versión, dispositivo o navegador.

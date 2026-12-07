@@ -1,0 +1,27 @@
+name: Épica
+description: Un objetivo grande con final claro. Agrupa tareas (casillas o sub-issues).
+type: Epic
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qué queremos conseguir y por qué.
+    validations:
+      required: true
+  - type: textarea
+    id: hecho
+    attributes:
+      label: Está hecha cuando…
+      description: Cómo sabremos que la épica está terminada.
+      placeholder: "- La web carga con dominio propio\n- Una consulta de prueba llega al correo"
+  - type: textarea
+    id: tareas
+    attributes:
+      label: Tareas
+      description: Lo pequeño, como casillas. Lo que necesite conversación o responsable, como sub-issue.
+      value: "- [ ] "
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas y enlaces
